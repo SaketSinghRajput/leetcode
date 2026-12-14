@@ -1,7 +1,9 @@
 class Solution:
     def isHappy(self, n: int) -> bool:
-        seen = set()
-        while n != 1 and n not in seen:
-            seen.add(n)
-            n = sum(int(d)**2 for d in str(n))
+        while n != 1 and n != 4:
+            total = 0
+            while n:
+                n, d = divmod(n, 10)
+                total += d * d
+            n = total
         return n == 1
