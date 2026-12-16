@@ -7,7 +7,7 @@ class Solution:
         
         while a:
             di = a % 10
-            num = num * pow(10, 1) + di
+            num = num * 10 + di
             a = a //10
             
         if num == x :
