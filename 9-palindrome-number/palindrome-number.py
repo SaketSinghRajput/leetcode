@@ -1,21 +1,17 @@
 class Solution:
     def isPalindrome(self, x: int) -> bool:
-        if x < 0:
+        if x != abs(x):
             return False
-        n = x
-        a = 0
-        while n != 0 :
-            d = n % 10
-            a = a * 10 + d
-            n = n // 10
+        num = 0
+        a = x
         
-        if a == x:
+        while a:
+            di = a % 10
+            num = num * pow(10, 1) + di
+            a = a //10
+            
+        if num == x :
             return True
-        
         return False
-
-
-
-
 
         
